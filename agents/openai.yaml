@@ -1,0 +1,4 @@
+interface:
+  display_name: "Set Up a Tutor"
+  short_description: "Create a personal study workspace for any subject"
+  default_prompt: "Use $setup-tutor to create a tutor in this project around my goals and any materials I provide."
